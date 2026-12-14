@@ -98,3 +98,13 @@ def load_pang_lee_sentences():
 if __name__ == "__main__":
     tr, va, te = load_imdb()
     print(len(tr), len(va), len(te), "| test movies:", te.movie_id.nunique())
+    # maas et al. say train and test have different movies, check it
+    train_full = pd.concat([tr, va])
+    common = set(train_full.movie_id) & set(te.movie_id)
+    print("movies in train and test:", len(common))
+    for m in common:
+        print(m, (train_full.movie_id == m).sum(), "train /", (te.movie_id == m).sum(), "test")
+    # how many reviews fit into the 300 tokens of the bilstm
+    lengths = tr.text.str.split().str.len()
+    print("mean length:", round(lengths.mean(), 1), "| median:", lengths.median())
+    print("share <= 300 words:", round((lengths <= 300).mean(), 3))
