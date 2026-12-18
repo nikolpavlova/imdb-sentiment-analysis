@@ -1,4 +1,4 @@
-# Data collection: IMDB reviews (Maas et al., 2011) + two Pang & Lee datasets for cross-domain testing
+# Data collection: IMDB reviews (Maas et al., 2011) + two Pang & Lee datasets for the cross-dataset test
 import hashlib
 import re
 import tarfile

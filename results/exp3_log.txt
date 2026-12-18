@@ -1,0 +1,27 @@
+    {'epoch': 1, 'train_loss': 0.4784, 'seconds': 84.0012, 'val_accuracy': 0.8546}
+    {'epoch': 2, 'train_loss': 0.2617, 'seconds': 49.2172, 'val_accuracy': 0.8676}
+    {'epoch': 3, 'train_loss': 0.1647, 'seconds': 48.4298, 'val_accuracy': 0.877}
+    {'epoch': 4, 'train_loss': 0.0966, 'seconds': 48.6713, 'val_accuracy': 0.874}
+    {'epoch': 5, 'train_loss': 0.0524, 'seconds': 48.9838, 'val_accuracy': 0.8688}
+IMDB test (in-domain, 25,000 reviews)      Naive Bayes          acc=0.8660 f1=0.8619
+IMDB test (in-domain, 25,000 reviews)      Logistic Regression  acc=0.9035 f1=0.9034
+IMDB test (in-domain, 25,000 reviews)      Linear SVM           acc=0.9047 f1=0.9046
+IMDB test (in-domain, 25,000 reviews)      NBSVM                acc=0.9014 f1=0.9036
+IMDB test (in-domain, 25,000 reviews)      BiLSTM               acc=0.8592 f1=0.8534
+Pang & Lee 2004 documents (2,000)          Naive Bayes          acc=0.8440 f1=0.8469
+Pang & Lee 2004 documents (2,000)          Logistic Regression  acc=0.9000 f1=0.8994
+Pang & Lee 2004 documents (2,000)          Linear SVM           acc=0.9000 f1=0.8991
+Pang & Lee 2004 documents (2,000)          NBSVM                acc=0.8900 f1=0.8917
+Pang & Lee 2004 documents (2,000)          BiLSTM               acc=0.7585 f1=0.7391
+Pang & Lee 2005 sentences (10,662)         Naive Bayes          acc=0.7541 f1=0.7685
+Pang & Lee 2005 sentences (10,662)         Logistic Regression  acc=0.7383 f1=0.7569
+Pang & Lee 2005 sentences (10,662)         Linear SVM           acc=0.7362 f1=0.7543
+Pang & Lee 2005 sentences (10,662)         NBSVM                acc=0.6270 f1=0.7230
+Pang & Lee 2005 sentences (10,662)         BiLSTM               acc=0.6798 f1=0.6142
+model                                  BiLSTM  Linear SVM  ...   NBSVM  Naive Bayes
+target                                                     ...                     
+IMDB test (in-domain, 25,000 reviews)  0.8592      0.9047  ...  0.9014       0.8660
+Pang & Lee 2004 documents (2,000)      0.7585      0.9000  ...  0.8900       0.8440
+Pang & Lee 2005 sentences (10,662)     0.6798      0.7362  ...  0.6270       0.7541
+
+[3 rows x 5 columns]

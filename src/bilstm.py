@@ -1,5 +1,5 @@
 # Deep learning model: bidirectional LSTM in PyTorch
-# LSTM keeps a memory state over the sequence (Lane et al., 2019, pp. 293-294),
+# LSTM keeps a memory state over the sequence (Lane et al., 2019, pp. 275-276),
 # BiLSTM as in Paramesha et al. (2023, p. 30778). Embeddings are learned from the training data.
 import time
 from collections import Counter

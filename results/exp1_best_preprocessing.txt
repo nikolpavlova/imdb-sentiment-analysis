@@ -1,0 +1,2 @@
+P4 WordNet lemmatisation
+{'norm': 'lemma'}

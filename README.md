@@ -12,7 +12,7 @@ Project for CSEBAIPNLP01 – Project: NLP, Task 1.
 | Logistic Regression (20k) | 90.35% | 0.903 |
 | NBSVM (20k) | 90.14% | 0.904 |
 | Multinomial Naive Bayes (20k) | 86.60% | 0.862 |
-| BiLSTM (20k) | 85.92% | 0.853 |
+| BiLSTM (20k) | 85.90% | 0.855 |
 
 Overall sentiment per movie (majority vote, movies with ≥ 5 test reviews): matches the true majority for **96.8%** of 1,589 movies.
 
@@ -21,7 +21,7 @@ All numbers are in `results/`, figures in `results/figures/`.
 ## Data
 
 - **IMDB Large Movie Review Dataset** (Maas et al., 2011) – downloaded automatically from Stanford on the first run (84 MB, checksum verified). Not stored in this repo.
-- **Pang & Lee (2004)** polarity dataset v2.0 and **Pang & Lee (2005)** sentence polarity dataset – loaded through NLTK, used only for the cross-domain test.
+- **Pang & Lee (2004)** polarity dataset v2.0 and **Pang & Lee (2005)** sentence polarity dataset – loaded through NLTK, used only for the cross-dataset test.
 
 ## Project structure
 

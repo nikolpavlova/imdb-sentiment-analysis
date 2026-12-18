@@ -1,0 +1,109 @@
+variant,n_train,seed,model,accuracy
+lowercase only,500,42,Naive Bayes,0.81316
+lowercase only,500,42,Linear SVM,0.82
+lowercase only,500,7,Naive Bayes,0.80776
+lowercase only,500,7,Linear SVM,0.81644
+lowercase only,500,2024,Naive Bayes,0.79076
+lowercase only,500,2024,Linear SVM,0.80452
+lowercase only,1000,42,Naive Bayes,0.83064
+lowercase only,1000,42,Linear SVM,0.8438
+lowercase only,1000,7,Naive Bayes,0.83064
+lowercase only,1000,7,Linear SVM,0.84032
+lowercase only,1000,2024,Naive Bayes,0.8136
+lowercase only,1000,2024,Linear SVM,0.83392
+lowercase only,2500,42,Naive Bayes,0.84756
+lowercase only,2500,42,Linear SVM,0.86604
+lowercase only,2500,7,Naive Bayes,0.85136
+lowercase only,2500,7,Linear SVM,0.86692
+lowercase only,2500,2024,Naive Bayes,0.84288
+lowercase only,2500,2024,Linear SVM,0.87052
+lowercase only,5000,42,Naive Bayes,0.85304
+lowercase only,5000,42,Linear SVM,0.88056
+lowercase only,5000,7,Naive Bayes,0.8598
+lowercase only,5000,7,Linear SVM,0.87992
+lowercase only,5000,2024,Naive Bayes,0.8558
+lowercase only,5000,2024,Linear SVM,0.883
+lowercase only,10000,42,Naive Bayes,0.86256
+lowercase only,10000,42,Linear SVM,0.89532
+lowercase only,10000,7,Naive Bayes,0.86764
+lowercase only,10000,7,Linear SVM,0.89352
+lowercase only,10000,2024,Naive Bayes,0.86388
+lowercase only,10000,2024,Linear SVM,0.89472
+lowercase only,20000,42,Naive Bayes,0.8688
+lowercase only,20000,42,Linear SVM,0.90272
+lowercase only,20000,7,Naive Bayes,0.8688
+lowercase only,20000,7,Linear SVM,0.90272
+lowercase only,20000,2024,Naive Bayes,0.8688
+lowercase only,20000,2024,Linear SVM,0.90272
+lemmatised,500,42,Naive Bayes,0.8192
+lemmatised,500,42,Linear SVM,0.82948
+lemmatised,500,7,Naive Bayes,0.8086
+lemmatised,500,7,Linear SVM,0.82072
+lemmatised,500,2024,Naive Bayes,0.79728
+lemmatised,500,2024,Linear SVM,0.8116
+lemmatised,1000,42,Naive Bayes,0.83528
+lemmatised,1000,42,Linear SVM,0.84908
+lemmatised,1000,7,Naive Bayes,0.82792
+lemmatised,1000,7,Linear SVM,0.84076
+lemmatised,1000,2024,Naive Bayes,0.81428
+lemmatised,1000,2024,Linear SVM,0.83884
+lemmatised,2500,42,Naive Bayes,0.84684
+lemmatised,2500,42,Linear SVM,0.86604
+lemmatised,2500,7,Naive Bayes,0.851
+lemmatised,2500,7,Linear SVM,0.86744
+lemmatised,2500,2024,Naive Bayes,0.84292
+lemmatised,2500,2024,Linear SVM,0.87208
+lemmatised,5000,42,Naive Bayes,0.85364
+lemmatised,5000,42,Linear SVM,0.88084
+lemmatised,5000,7,Naive Bayes,0.86004
+lemmatised,5000,7,Linear SVM,0.8816
+lemmatised,5000,2024,Naive Bayes,0.85508
+lemmatised,5000,2024,Linear SVM,0.8848
+lemmatised,10000,42,Naive Bayes,0.86168
+lemmatised,10000,42,Linear SVM,0.8946
+lemmatised,10000,7,Naive Bayes,0.86612
+lemmatised,10000,7,Linear SVM,0.8932
+lemmatised,10000,2024,Naive Bayes,0.86148
+lemmatised,10000,2024,Linear SVM,0.89584
+lemmatised,20000,42,Naive Bayes,0.86604
+lemmatised,20000,42,Linear SVM,0.90472
+lemmatised,20000,7,Naive Bayes,0.86604
+lemmatised,20000,7,Linear SVM,0.90472
+lemmatised,20000,2024,Naive Bayes,0.86604
+lemmatised,20000,2024,Linear SVM,0.90472
+Porter stemmed,500,42,Naive Bayes,0.81536
+Porter stemmed,500,42,Linear SVM,0.82524
+Porter stemmed,500,7,Naive Bayes,0.80548
+Porter stemmed,500,7,Linear SVM,0.8196
+Porter stemmed,500,2024,Naive Bayes,0.79328
+Porter stemmed,500,2024,Linear SVM,0.8092
+Porter stemmed,1000,42,Naive Bayes,0.8326
+Porter stemmed,1000,42,Linear SVM,0.84672
+Porter stemmed,1000,7,Naive Bayes,0.82792
+Porter stemmed,1000,7,Linear SVM,0.84148
+Porter stemmed,1000,2024,Naive Bayes,0.81476
+Porter stemmed,1000,2024,Linear SVM,0.83868
+Porter stemmed,2500,42,Naive Bayes,0.8458
+Porter stemmed,2500,42,Linear SVM,0.86632
+Porter stemmed,2500,7,Naive Bayes,0.85068
+Porter stemmed,2500,7,Linear SVM,0.86748
+Porter stemmed,2500,2024,Naive Bayes,0.84204
+Porter stemmed,2500,2024,Linear SVM,0.8726
+Porter stemmed,5000,42,Naive Bayes,0.8524
+Porter stemmed,5000,42,Linear SVM,0.88044
+Porter stemmed,5000,7,Naive Bayes,0.85952
+Porter stemmed,5000,7,Linear SVM,0.88032
+Porter stemmed,5000,2024,Naive Bayes,0.85548
+Porter stemmed,5000,2024,Linear SVM,0.8862
+Porter stemmed,10000,42,Naive Bayes,0.86088
+Porter stemmed,10000,42,Linear SVM,0.89424
+Porter stemmed,10000,7,Naive Bayes,0.8672
+Porter stemmed,10000,7,Linear SVM,0.89272
+Porter stemmed,10000,2024,Naive Bayes,0.86288
+Porter stemmed,10000,2024,Linear SVM,0.89516
+Porter stemmed,20000,42,Naive Bayes,0.86672
+Porter stemmed,20000,42,Linear SVM,0.90228
+Porter stemmed,20000,7,Naive Bayes,0.86672
+Porter stemmed,20000,7,Linear SVM,0.90228
+Porter stemmed,20000,2024,Naive Bayes,0.86672
+Porter stemmed,20000,2024,Linear SVM,0.90228

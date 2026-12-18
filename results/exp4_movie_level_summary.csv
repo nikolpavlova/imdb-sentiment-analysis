@@ -1,0 +1,9 @@
+,value
+movies_with_min_reviews,1611.0
+min_reviews,5.0
+movies_with_clear_majority,1589.0
+verdict_agreement,0.9679043423536816
+mae_positive_share,0.07930235342252248
+spearman_pred_share_vs_mean_rating,0.9018890362842583
+spearman_p,0.0
+median_reviews_per_movie,9.0

@@ -1,0 +1,9 @@
+setting,accuracy,only_P0_correct,only_setting_correct,p_value
+P0 lowercase only,0.9008,0,0,1.0
+P1 stop words removed (full list),0.8952,163,135,0.11765308021026624
+P2 stop words removed (negations kept),0.8992,137,129,0.6678598316496918
+P3 Porter stemming,0.9014,91,94,0.8831496927414335
+P4 WordNet lemmatisation,0.9068,81,111,0.03608340229293405
+P5 negation tagging,0.9056,74,98,0.07917325775432993
+P6 P2 + lemmatisation,0.8954,181,154,0.15534845626237337
+P7 P2 + lemmatisation + negation tagging,0.899,168,159,0.6582650168858828

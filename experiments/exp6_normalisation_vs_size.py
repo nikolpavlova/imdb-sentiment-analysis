@@ -1,4 +1,4 @@
-# Experiment 6: does lemmatisation / stemming help more with less data? (Lane et al., 2019, p. 93)
+# Experiment 6: does lemmatisation / stemming help more with less data? (Lane et al., 2019, p. 62)
 import sys
 from pathlib import Path
 

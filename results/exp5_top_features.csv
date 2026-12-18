@@ -1,0 +1,26 @@
+negative_ngram,negative_weight,positive_ngram,positive_weight
+worst,-3.819,great,3.314
+bad,-3.759,excellent,2.921
+awful,-3.485,perfect,2.584
+bore,-3.377,fun,2.247
+waste,-3.032,the best,2.12
+the worst,-3.005,wonderful,2.095
+poor,-2.784,amaze,1.931
+nothing,-2.397,best,1.928
+dull,-2.366,enjoyable,1.917
+poorly,-2.363,today,1.877
+disappointment,-2.296,love this,1.872
+terrible,-2.229,enjoy,1.86
+save,-2.171,favorite,1.843
+disappoint,-2.156,love,1.837
+fail,-2.131,a must,1.767
+annoy,-2.109,be excellent,1.748
+unfortunately,-2.035,well,1.707
+stupid,-2.01,highly recommend,1.684
+worse,-2.007,beautiful,1.603
+no,-2.003,superb,1.593
+horrible,-1.996,rare,1.591
+lack,-1.839,this be,1.591
+mess,-1.814,still,1.539
+instead,-1.774,better than,1.502
+oh,-1.733,surprise,1.49

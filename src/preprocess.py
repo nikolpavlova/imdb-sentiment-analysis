@@ -2,16 +2,8 @@
 import re
 from functools import lru_cache
 
-import nltk
 from nltk.corpus import stopwords
 from nltk.stem import PorterStemmer, WordNetLemmatizer
-
-# download the NLTK data the first time
-for res, path in (("stopwords", "corpora/stopwords"), ("wordnet", "corpora/wordnet"), ("omw-1.4", "corpora/omw-1.4")):
-    try:
-        nltk.data.find(path)
-    except LookupError:
-        nltk.download(res, quiet=True)
 
 TOKEN_RE = re.compile(r"[a-z]+(?:'[a-z]+)?|[.!?,;:]")
 HTML_RE = re.compile(r"<[^>]+>")

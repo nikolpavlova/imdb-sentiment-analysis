@@ -1,0 +1,84 @@
+A | P0 lowercase only                             | Naive Bayes          | acc=0.8772
+A | P0 lowercase only                             | Logistic Regression  | acc=0.8884
+A | P0 lowercase only                             | Linear SVM           | acc=0.9008
+A | P1 stop words removed (full list)             | Naive Bayes          | acc=0.8840
+A | P1 stop words removed (full list)             | Logistic Regression  | acc=0.8822
+A | P1 stop words removed (full list)             | Linear SVM           | acc=0.8952
+A | P2 stop words removed (negations kept)        | Naive Bayes          | acc=0.8846
+A | P2 stop words removed (negations kept)        | Logistic Regression  | acc=0.8828
+A | P2 stop words removed (negations kept)        | Linear SVM           | acc=0.8992
+A | P3 Porter stemming                            | Naive Bayes          | acc=0.8756
+A | P3 Porter stemming                            | Logistic Regression  | acc=0.8902
+A | P3 Porter stemming                            | Linear SVM           | acc=0.9014
+A | P4 WordNet lemmatisation                      | Naive Bayes          | acc=0.8770
+A | P4 WordNet lemmatisation                      | Logistic Regression  | acc=0.8916
+A | P4 WordNet lemmatisation                      | Linear SVM           | acc=0.9068
+A | P5 negation tagging                           | Naive Bayes          | acc=0.8714
+A | P5 negation tagging                           | Logistic Regression  | acc=0.8868
+A | P5 negation tagging                           | Linear SVM           | acc=0.9056
+A | P6 P2 + lemmatisation                         | Naive Bayes          | acc=0.8854
+A | P6 P2 + lemmatisation                         | Logistic Regression  | acc=0.8840
+A | P6 P2 + lemmatisation                         | Linear SVM           | acc=0.8954
+A | P7 P2 + lemmatisation + negation tagging      | Naive Bayes          | acc=0.8852
+A | P7 P2 + lemmatisation + negation tagging      | Logistic Regression  | acc=0.8868
+A | P7 P2 + lemmatisation + negation tagging      | Linear SVM           | acc=0.8990
+Best preprocessing (mean accuracy over the three models): P4 WordNet lemmatisation
+B | BoW counts, unigrams                          | Naive Bayes          | acc=0.8376 | features=32679
+B | BoW counts, unigrams                          | Logistic Regression  | acc=0.8646 | features=32679
+B | BoW counts, unigrams                          | Linear SVM           | acc=0.8444 | features=32679
+B | BoW counts, uni+bigrams                       | Naive Bayes          | acc=0.8670 | features=326076
+B | BoW counts, uni+bigrams                       | Logistic Regression  | acc=0.8920 | features=326076
+B | BoW counts, uni+bigrams                       | Linear SVM           | acc=0.8862 | features=326076
+B | Binary, uni+bigrams                           | Naive Bayes          | acc=0.8742 | features=326076
+B | Binary, uni+bigrams                           | Logistic Regression  | acc=0.8892 | features=326076
+B | Binary, uni+bigrams                           | Linear SVM           | acc=0.8834 | features=326076
+B | TF-IDF, unigrams                              | Naive Bayes          | acc=0.8558 | features=32679
+B | TF-IDF, unigrams                              | Logistic Regression  | acc=0.8822 | features=32679
+B | TF-IDF, unigrams                              | Linear SVM           | acc=0.8822 | features=32679
+B | TF-IDF, uni+bigrams                           | Naive Bayes          | acc=0.8770 | features=326076
+B | TF-IDF, uni+bigrams                           | Logistic Regression  | acc=0.8916 | features=326076
+B | TF-IDF, uni+bigrams                           | Linear SVM           | acc=0.9068 | features=326076
+C | alpha=0.01     | Naive Bayes          | acc=0.8800
+C | alpha=0.03     | Naive Bayes          | acc=0.8812
+C | alpha=0.1      | Naive Bayes          | acc=0.8842
+C | alpha=0.3      | Naive Bayes          | acc=0.8818
+C | alpha=1.0      | Naive Bayes          | acc=0.8770
+C | C=1        | Logistic Regression  | acc=0.8916
+C | C=3        | Logistic Regression  | acc=0.9002
+C | C=10       | Logistic Regression  | acc=0.9054
+C | C=30       | Logistic Regression  | acc=0.9066
+C | C=100      | Logistic Regression  | acc=0.9058
+C | C=0.1      | Linear SVM           | acc=0.8932
+C | C=0.3      | Linear SVM           | acc=0.9028
+C | C=1        | Linear SVM           | acc=0.9068
+C | C=3        | Linear SVM           | acc=0.9046
+C | C=10       | Linear SVM           | acc=0.9046
+model                                          Linear SVM  ...  Naive Bayes
+part setting                                               ...             
+A    P0 lowercase only                             0.9008  ...       0.8772
+     P1 stop words removed (full list)             0.8952  ...       0.8840
+     P2 stop words removed (negations kept)        0.8992  ...       0.8846
+     P3 Porter stemming                            0.9014  ...       0.8756
+     P4 WordNet lemmatisation                      0.9068  ...       0.8770
+     P5 negation tagging                           0.9056  ...       0.8714
+     P6 P2 + lemmatisation                         0.8954  ...       0.8854
+     P7 P2 + lemmatisation + negation tagging      0.8990  ...       0.8852
+B    Binary, uni+bigrams                           0.8834  ...       0.8742
+     BoW counts, uni+bigrams                       0.8862  ...       0.8670
+     BoW counts, unigrams                          0.8444  ...       0.8376
+     TF-IDF, uni+bigrams                           0.9068  ...       0.8770
+     TF-IDF, unigrams                              0.8822  ...       0.8558
+C    C=0.1                                         0.8932  ...          NaN
+     C=0.3                                         0.9028  ...          NaN
+     C=1                                           0.9068  ...          NaN
+     C=10                                          0.9046  ...          NaN
+     C=100                                            NaN  ...          NaN
+     C=3                                           0.9046  ...          NaN
+     C=30                                             NaN  ...          NaN
+     alpha=0.01                                       NaN  ...       0.8800
+     alpha=0.03                                       NaN  ...       0.8812
+     alpha=0.1                                        NaN  ...       0.8842
+     alpha=0.3                                        NaN  ...       0.8818
+     alpha=1.0                                        NaN  ...       0.8770
+
+[25 rows x 3 columns]
